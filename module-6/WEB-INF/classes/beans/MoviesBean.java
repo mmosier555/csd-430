@@ -1,5 +1,6 @@
 package beans;
 
+import java.io.Serializable;
 import java.sql.Connection;
 import java.sql.DriverManager;
 import java.sql.PreparedStatement;
@@ -14,7 +15,13 @@ import java.util.List;
  * meganmoviesdata table in the CSD430 database.
  * Author: Megan Mosier
  */
-public class MoviesBean {
+public class MoviesBean implements Serializable {
+
+    private static final long serialVersionUID = 1L;
+
+    // JavaBeans need a public no-argument constructor
+    public MoviesBean() {
+    }
 
 
     private static final String URL = "jdbc:mysql://localhost:3306/CSD430";
